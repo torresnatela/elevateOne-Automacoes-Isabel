@@ -4,7 +4,7 @@ import { getCurrentUser } from "@/server/lib/current-user";
 import { hasRole } from "@/server/policies/authorization";
 import { UsersManager } from "@/views/components/UsersManager";
 
-export const metadata = { title: "Utilizadores | ElevateOne" };
+export const metadata = { title: "Utilizadores | IGF" };
 
 export default async function UsersPage() {
   const user = await getCurrentUser();

@@ -3,7 +3,7 @@ import { chatService } from "@/server/container";
 import { getCurrentUser } from "@/server/lib/current-user";
 import { ChatView } from "@/views/components/ChatView";
 
-export const metadata = { title: "Chat | ElevateOne" };
+export const metadata = { title: "Chat | IGF" };
 
 export default async function ChatPage() {
   const user = await getCurrentUser();

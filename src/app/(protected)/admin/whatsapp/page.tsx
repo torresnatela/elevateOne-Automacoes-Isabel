@@ -4,7 +4,7 @@ import { getCurrentUser } from "@/server/lib/current-user";
 import { hasRole } from "@/server/policies/authorization";
 import { WhatsappNumbers } from "@/views/components/WhatsappNumbers";
 
-export const metadata = { title: "WhatsApp | ElevateOne" };
+export const metadata = { title: "WhatsApp | IGF" };
 
 export default async function WhatsappPage() {
   const user = await getCurrentUser();

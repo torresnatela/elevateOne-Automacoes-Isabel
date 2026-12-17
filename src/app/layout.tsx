@@ -1,28 +1,29 @@
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
+import { Nunito_Sans, Quicksand } from "next/font/google";
 import "./globals.css";
 
-/** A letra da interface, a mesma do AI Office, com os seus tamanhos óticos. */
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter", axes: ["opsz"] });
+/** A letra do texto, com os seus tamanhos óticos, e a dos títulos, arredondada como a logo da IGF. */
+const nunito = Nunito_Sans({ subsets: ["latin"], variable: "--font-nunito", axes: ["opsz"] });
+const quicksand = Quicksand({ subsets: ["latin"], variable: "--font-quicksand" });
 
 export const metadata: Metadata = {
-  title: "ElevateOne Automações",
-  description: "Plataforma de automações ElevateOne",
+  title: "Automações IGF",
+  description: "A equipa digital da IGF Contabilidade e Fiscalidade",
 };
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f5f6f8" },
-    { media: "(prefers-color-scheme: dark)", color: "#0b0e16" },
+    { media: "(prefers-color-scheme: light)", color: "#f8f6f7" },
+    { media: "(prefers-color-scheme: dark)", color: "#141213" },
   ],
-  colorScheme: "dark light",
+  colorScheme: "light dark",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="pt-BR" className={inter.variable}>
+    <html lang="pt-BR" className={`${nunito.variable} ${quicksand.variable}`}>
       <body>{children}</body>
     </html>
   );

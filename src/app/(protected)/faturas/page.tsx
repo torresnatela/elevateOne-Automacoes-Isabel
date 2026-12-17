@@ -6,7 +6,7 @@ import { invoiceFilterSchema } from "@/server/validators/invoice.schemas";
 import { InvoicesTable } from "@/views/components/InvoicesTable";
 import { MailSyncPanel } from "@/views/components/MailSyncPanel";
 
-export const metadata = { title: "Faturas | ElevateOne" };
+export const metadata = { title: "Faturas | IGF" };
 
 export default async function InvoicesPage({
   searchParams,

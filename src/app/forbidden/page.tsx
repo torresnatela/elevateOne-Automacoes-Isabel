@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Icon } from "@/views/components/Icon";
 
-export const metadata = { title: "Acesso negado | ElevateOne" };
+export const metadata = { title: "Acesso negado | IGF" };
 
 export default function ForbiddenPage() {
   return (

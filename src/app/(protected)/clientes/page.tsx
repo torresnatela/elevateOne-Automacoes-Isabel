@@ -3,7 +3,7 @@ import { clientService, userAdminService } from "@/server/container";
 import { getCurrentUser } from "@/server/lib/current-user";
 import { ClientsList } from "@/views/components/ClientsList";
 
-export const metadata = { title: "Clientes | ElevateOne" };
+export const metadata = { title: "Clientes | IGF" };
 
 export default async function ClientsPage() {
   const user = await getCurrentUser();
