@@ -4,7 +4,7 @@ import { getCurrentUser } from "@/server/lib/current-user";
 import { GoogleConnection } from "@/views/components/GoogleConnection";
 import { MicrosoftConnection } from "@/views/components/MicrosoftConnection";
 
-export const metadata = { title: "Integrações | ElevateOne" };
+export const metadata = { title: "Integrações | IGF" };
 
 export default async function IntegrationsPage({
   searchParams,

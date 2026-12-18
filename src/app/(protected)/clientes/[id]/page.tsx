@@ -8,7 +8,7 @@ import { ClientForm } from "@/views/components/ClientForm";
 import { ClientEmailsList } from "@/views/components/ClientEmailsList";
 import { InvoicesTable } from "@/views/components/InvoicesTable";
 
-export const metadata = { title: "Cliente | ElevateOne" };
+export const metadata = { title: "Cliente | IGF" };
 
 const TABS = [
   { id: "dados", label: "Dados" },

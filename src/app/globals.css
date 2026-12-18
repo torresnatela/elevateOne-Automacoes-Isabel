@@ -1,88 +1,71 @@
 /*
- * O aspeto do ElevateOne Automações. Os tokens são os do sistema de design do AI Office
- * (ElevateOne-PT/ai-office, src/ui/ds/tokens.css): as mesmas cores, a mesma letra, os mesmos
- * raios e sombras, para os dois produtos parecerem um só. O tema segue o do sistema: escuro
- * por omissão, claro quando o sistema o pede.
+ * O aspeto das Automações IGF: as cores da logo da IGF Contabilidade e Fiscalidade (o magenta e
+ * o grafite), a letra arredondada dela nos títulos e cantos suaves que ecoam o círculo. O tema
+ * segue o do sistema: claro por omissão, escuro quando o sistema o pede.
  */
 :root {
-  color-scheme: dark;
+  color-scheme: light;
 
   /* ── cor: o fundo, as superfícies (de trás para a frente), o texto, as bordas ── */
-  --cor-fundo: #0b0e16;
-  --cor-superficie-1: #10141e;
-  --cor-superficie-2: #161b27;
-  --cor-superficie-3: #1e2432;
-  --cor-texto: #eef1f7;
-  --cor-texto-2: #a9b1c4;
-  --cor-texto-3: #959db3;
-  --cor-icone: #8a93aa;
-  --cor-borda: rgb(255 255 255 / 0.07);
-  --cor-borda-forte: rgb(255 255 255 / 0.12);
-  --cor-realce: rgb(255 255 255 / 0.05);
-  --cor-realce-forte: rgb(255 255 255 / 0.08);
+  --cor-fundo: #f8f6f7;
+  --cor-superficie-1: #ffffff;
+  --cor-superficie-2: #f6f1f4;
+  --cor-superficie-3: #efe8ec;
+  --cor-texto: #1b1a1a;
+  --cor-texto-2: #5a5257;
+  --cor-texto-3: #6e6670;
+  --cor-icone: #7d7379;
+  --cor-borda: #ece4e9;
+  --cor-borda-forte: #e2d6dd;
+  --cor-realce: rgb(165 44 129 / 0.05);
+  --cor-realce-forte: rgb(165 44 129 / 0.08);
 
-  /* a marca: o azul ElevateOne, um mais claro para texto e ícones sobre o escuro, o seu brilho */
-  --marca: #1a72b8;
-  --cor-destaque: color-mix(in oklab, var(--marca) 58%, white);
-  --cor-brilho: color-mix(in oklab, var(--marca) 55%, transparent);
-  --cor-marca-suave: color-mix(in oklab, var(--marca) 18%, transparent);
+  /* a marca: o magenta da IGF, um mais fundo para texto e ícones sobre o claro, o seu brilho */
+  --marca: #a52c81;
+  --cor-destaque: #86206a;
+  --cor-brilho: rgb(165 44 129 / 0.35);
+  --cor-marca-suave: #fbf2f8;
   --cor-sobre-cor: #ffffff;
 
-  --botao-primario-fundo: linear-gradient(
-    180deg,
-    var(--marca),
-    color-mix(in oklab, var(--marca) 86%, black)
-  );
-  --botao-primario-hover: linear-gradient(
-    180deg,
-    color-mix(in oklab, var(--marca) 92%, white),
-    var(--marca)
-  );
-  --botao-primario-borda: color-mix(in oklab, var(--marca) 70%, black);
-  --botao-primario-sombra:
-    inset 0 1px 0 color-mix(in oklab, white 22%, transparent), 0 1px 2px rgb(0 0 0 / 0.4),
-    0 6px 14px -8px var(--cor-brilho);
+  --botao-primario-fundo: var(--marca);
+  --botao-primario-hover: #92256f;
+  --botao-primario-borda: var(--marca);
+  --botao-primario-sombra: 0 6px 14px -8px rgb(165 44 129 / 0.7);
 
   /* aceso: o que está aberto (a página na navegação) */
-  --aceso-fundo: linear-gradient(
-    180deg,
-    color-mix(in oklab, var(--marca) 22%, var(--cor-superficie-2)),
-    color-mix(in oklab, var(--marca) 8%, var(--cor-superficie-1))
-  );
-  --aceso-contorno:
-    inset 0 0 0 1px color-mix(in oklab, var(--cor-destaque) 38%, transparent),
-    inset 0 1px 0 var(--cor-realce-forte);
-  --aceso-brilho:
-    0 0 10px -2px color-mix(in oklab, var(--cor-destaque) 45%, transparent),
-    0 0 24px -6px color-mix(in oklab, var(--marca) 60%, transparent);
+  --aceso-fundo: #f5ddeb;
+  --aceso-texto: #86206a;
+  --aceso-contorno: inset 0 0 0 1px transparent;
+  --aceso-brilho: 0 0 0 0 transparent;
 
   /* os estados: a cor (pontos, ícones), o fundo e o texto */
-  --cor-sucesso: #4fd1a5;
-  --cor-sucesso-fundo: rgb(79 209 165 / 0.14);
-  --cor-sucesso-texto: #8be4c6;
-  --cor-aviso: #f0b44c;
-  --cor-aviso-fundo: rgb(240 180 76 / 0.14);
-  --cor-aviso-texto: #f6cd85;
-  --cor-perigo: #ff5d62;
-  --cor-perigo-fundo: rgb(255 93 98 / 0.13);
-  --cor-perigo-texto: #ffaeb1;
+  --cor-sucesso: #1f8a5b;
+  --cor-sucesso-fundo: #e3f4ec;
+  --cor-sucesso-texto: #13643f;
+  --cor-aviso: #c58512;
+  --cor-aviso-fundo: #fbf0dc;
+  --cor-aviso-texto: #7a4e07;
+  --cor-perigo: #d0453a;
+  --cor-perigo-fundo: #fce6e4;
+  --cor-perigo-texto: #9b2c22;
 
-  /* ── letra: só a Inter ── */
-  --fonte: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --peso-normal: 450;
-  --peso-medio: 550;
-  --peso-forte: 650;
+  /* ── letra: a Nunito Sans no texto, a Quicksand (arredondada, como a logo) nos títulos ── */
+  --fonte: var(--font-nunito), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fonte-titulo: var(--font-quicksand), var(--fonte);
+  --peso-normal: 400;
+  --peso-medio: 600;
+  --peso-forte: 700;
   --peso-titulo: 700;
 
   /* ── cantos, sombras, movimento ── */
-  --raio-1: 4px;
-  --raio-2: 6px;
-  --raio-3: 8px;
-  --raio-4: 12px;
+  --raio-1: 6px;
+  --raio-2: 10px;
+  --raio-3: 12px;
+  --raio-4: 16px;
   --raio-pilula: 999px;
-  --sombra-1: 0 1px 2px rgb(0 0 0 / 0.3), inset 0 1px 0 rgb(255 255 255 / 0.03);
-  --sombra-2: 0 18px 40px -16px rgb(0 0 0 / 0.62), inset 0 1px 0 rgb(255 255 255 / 0.05);
-  --sombra-ladrilho: 0 8px 20px -10px rgb(0 0 0 / 0.7);
+  --sombra-1: 0 1px 2px rgb(27 26 26 / 0.04);
+  --sombra-2: 0 18px 40px -24px rgb(27 26 26 / 0.25), 0 2px 6px -2px rgb(27 26 26 / 0.05);
+  --sombra-ladrilho: 0 4px 12px -6px rgb(27 26 26 / 0.18);
   --dur: 120ms;
 
   /* ── a moldura ── */
@@ -90,52 +73,46 @@
   --alvo-toque: 44px;
 }
 
-@media (prefers-color-scheme: light) {
+@media (prefers-color-scheme: dark) {
   :root {
-    color-scheme: light;
+    color-scheme: dark;
 
-    --cor-fundo: #f5f6f8;
-    --cor-superficie-1: #ffffff;
-    --cor-superficie-2: #f0f2f5;
-    --cor-superficie-3: #e8ebf0;
-    --cor-texto: #111827;
-    --cor-texto-2: #4b5567;
-    --cor-texto-3: #596274;
-    --cor-icone: #717a8c;
-    --cor-borda: rgb(17 24 39 / 0.08);
-    --cor-borda-forte: rgb(17 24 39 / 0.14);
-    --cor-realce: rgb(17 24 39 / 0.04);
-    --cor-realce-forte: rgb(17 24 39 / 0.07);
+    --cor-fundo: #141213;
+    --cor-superficie-1: #1f1b1d;
+    --cor-superficie-2: #262124;
+    --cor-superficie-3: #2f292c;
+    --cor-texto: #f4eff2;
+    --cor-texto-2: #c9bec5;
+    --cor-texto-3: #a99da5;
+    --cor-icone: #9a8e96;
+    --cor-borda: rgb(255 255 255 / 0.08);
+    --cor-borda-forte: rgb(255 255 255 / 0.14);
+    --cor-realce: rgb(255 255 255 / 0.05);
+    --cor-realce-forte: rgb(255 255 255 / 0.08);
 
-    --cor-destaque: color-mix(in oklab, var(--marca) 85%, black);
-    --cor-brilho: color-mix(in oklab, var(--marca) 30%, transparent);
-    --cor-marca-suave: color-mix(in oklab, var(--marca) 10%, transparent);
+    --cor-destaque: #efa3d2;
+    --cor-brilho: rgb(224 123 190 / 0.4);
+    --cor-marca-suave: rgb(165 44 129 / 0.18);
 
-    --botao-primario-borda: color-mix(in oklab, var(--marca) 78%, black);
-    --botao-primario-sombra:
-      inset 0 1px 0 color-mix(in oklab, white 24%, transparent), 0 1px 2px rgb(17 24 39 / 0.18),
-      0 4px 10px -4px color-mix(in oklab, var(--marca) 45%, transparent);
+    --botao-primario-hover: #b8398f;
+    --botao-primario-sombra: 0 6px 14px -8px rgb(0 0 0 / 0.6);
 
-    --aceso-fundo: linear-gradient(180deg, #ffffff, color-mix(in oklab, var(--marca) 7%, #ffffff));
-    --aceso-contorno:
-      inset 0 0 0 1px color-mix(in oklab, var(--marca) 32%, transparent), inset 0 1px 0 #ffffff;
-    --aceso-brilho:
-      0 1px 2px rgb(17 24 39 / 0.06),
-      0 3px 10px -3px color-mix(in oklab, var(--marca) 35%, transparent);
+    --aceso-fundo: rgb(224 123 190 / 0.16);
+    --aceso-texto: #efa3d2;
 
-    --cor-sucesso: #12a374;
-    --cor-sucesso-fundo: rgb(18 163 116 / 0.12);
-    --cor-sucesso-texto: #0b6b4c;
-    --cor-aviso: #d48a10;
-    --cor-aviso-fundo: rgb(212 138 16 / 0.14);
-    --cor-aviso-texto: #835500;
-    --cor-perigo: #e5484d;
-    --cor-perigo-fundo: rgb(229 72 77 / 0.1);
-    --cor-perigo-texto: #b42328;
+    --cor-sucesso: #4fd196;
+    --cor-sucesso-fundo: rgb(79 209 150 / 0.14);
+    --cor-sucesso-texto: #8fe3bc;
+    --cor-aviso: #f0b44c;
+    --cor-aviso-fundo: rgb(240 180 76 / 0.14);
+    --cor-aviso-texto: #f6cd85;
+    --cor-perigo: #ff6b63;
+    --cor-perigo-fundo: rgb(255 107 99 / 0.13);
+    --cor-perigo-texto: #ffaea9;
 
-    --sombra-1: 0 1px 2px rgb(17 24 39 / 0.06), 0 0 0 1px rgb(17 24 39 / 0.02);
-    --sombra-2: 0 12px 32px -12px rgb(17 24 39 / 0.18), 0 2px 6px -2px rgb(17 24 39 / 0.06);
-    --sombra-ladrilho: 0 4px 12px -6px rgb(17 24 39 / 0.2);
+    --sombra-1: 0 1px 2px rgb(0 0 0 / 0.3);
+    --sombra-2: 0 18px 40px -16px rgb(0 0 0 / 0.62);
+    --sombra-ladrilho: 0 8px 20px -10px rgb(0 0 0 / 0.7);
   }
 }
 
@@ -225,7 +202,7 @@ strong {
   padding: 16px 12px;
   overflow-y: auto;
   border-right: 1px solid var(--cor-borda);
-  background: var(--cor-fundo);
+  background: var(--cor-superficie-1);
 }
 .nav-links {
   display: flex;
@@ -247,35 +224,31 @@ strong {
   display: grid;
   place-items: center;
   flex: none;
-  width: 34px;
-  height: 34px;
-  border-radius: var(--raio-3);
-  background: linear-gradient(180deg, var(--cor-superficie-3), var(--cor-superficie-2));
-  box-shadow:
-    inset 0 0 0 1px var(--cor-borda-forte),
-    inset 0 1px 0 var(--cor-realce-forte),
-    0 0 20px -6px var(--cor-brilho),
-    var(--sombra-ladrilho);
+  width: 44px;
+  height: 44px;
 }
 .simbolo img {
-  width: auto;
-  height: 22px;
+  width: 100%;
+  height: 100%;
+}
+.simbolo .logo-escura {
+  display: none;
+}
+@media (prefers-color-scheme: dark) {
+  .simbolo .logo-clara {
+    display: none;
+  }
+  .simbolo .logo-escura {
+    display: block;
+  }
 }
 .simbolo.pequeno {
-  width: 28px;
-  height: 28px;
-  border-radius: var(--raio-2);
-}
-.simbolo.pequeno img {
-  height: 16px;
+  width: 30px;
+  height: 30px;
 }
 .simbolo.grande {
-  width: 56px;
-  height: 56px;
-  border-radius: var(--raio-4);
-}
-.simbolo.grande img {
-  height: 34px;
+  width: 120px;
+  height: 120px;
 }
 .marca-textos {
   display: grid;
@@ -283,7 +256,8 @@ strong {
   line-height: 1.15;
 }
 .marca-nome {
-  font-size: 16px;
+  font-family: var(--fonte-titulo);
+  font-size: 17px;
   font-weight: var(--peso-forte);
   letter-spacing: -0.01em;
 }
@@ -316,7 +290,8 @@ strong {
 .nav-item[aria-current="page"],
 .nav-item[aria-current="page"]:hover {
   background: var(--aceso-fundo);
-  color: var(--cor-texto);
+  color: var(--aceso-texto);
+  font-weight: var(--peso-forte);
   box-shadow: var(--aceso-contorno), var(--aceso-brilho);
 }
 .nav-item[aria-current="page"] .icone {
@@ -433,7 +408,8 @@ strong {
   gap: 8px;
 }
 .titulo {
-  font-size: 24px;
+  font-family: var(--fonte-titulo);
+  font-size: 28px;
   font-weight: var(--peso-titulo);
   letter-spacing: -0.015em;
   line-height: 1.15;
@@ -443,6 +419,7 @@ strong {
   color: var(--cor-texto-2);
 }
 .subtitulo {
+  font-family: var(--fonte-titulo);
   font-size: 16px;
   font-weight: var(--peso-forte);
   letter-spacing: -0.01em;
@@ -507,7 +484,8 @@ strong {
   min-width: 0;
 }
 .cartao-titulo {
-  font-size: 15px;
+  font-family: var(--fonte-titulo);
+  font-size: 16px;
   font-weight: var(--peso-forte);
 }
 .cartao-desc {
@@ -539,10 +517,7 @@ a.cartao:hover {
   width: 40px;
   height: 40px;
   border-radius: var(--raio-3);
-  background: linear-gradient(180deg, var(--cor-superficie-3), var(--cor-superficie-2));
-  box-shadow:
-    inset 0 0 0 1px var(--cor-borda-forte),
-    0 0 24px -8px var(--cor-brilho);
+  background: var(--cor-marca-suave);
   color: var(--cor-destaque);
 }
 .ladrilho.pequeno {
@@ -602,8 +577,9 @@ a.cartao:hover {
   background: var(--botao-primario-hover);
 }
 .botao.secundario {
-  border-color: var(--cor-borda);
-  background: var(--cor-realce);
+  border-color: var(--cor-borda-forte);
+  background: var(--cor-superficie-1);
+  color: var(--cor-texto);
 }
 .botao.secundario:hover:not(:disabled),
 .botao.fantasma:hover:not(:disabled) {
@@ -612,6 +588,7 @@ a.cartao:hover {
 }
 .botao.perigo {
   color: var(--cor-perigo-texto);
+  font-weight: var(--peso-forte);
 }
 .botao.perigo:hover:not(:disabled) {
   background: var(--cor-perigo-fundo);
@@ -650,7 +627,7 @@ a.cartao:hover {
   padding: 0 12px;
   border: 1px solid var(--cor-borda-forte);
   border-radius: var(--raio-3);
-  background: var(--cor-fundo);
+  background: var(--cor-superficie-1);
   color: var(--cor-texto);
   /* (16 px: um iPhone não aproxima um campo deste tamanho) */
   font-size: 16px;
@@ -665,9 +642,10 @@ a.cartao:hover {
   border-color: color-mix(in oklab, var(--cor-texto) 22%, transparent);
 }
 .entrada:focus-visible {
+  /* (o destaque: #86206a no claro, #efa3d2 no escuro, ambos acima de 3:1 sobre o campo) */
   border-color: var(--cor-destaque);
   outline: none;
-  box-shadow: 0 0 0 3px color-mix(in oklab, var(--cor-destaque) 28%, transparent);
+  box-shadow: 0 0 0 4px var(--cor-marca-suave);
 }
 textarea.entrada {
   height: auto;
@@ -844,6 +822,7 @@ select.entrada {
   margin-bottom: 4px;
 }
 .vazio-titulo {
+  font-family: var(--fonte-titulo);
   font-size: 16px;
   font-weight: var(--peso-forte);
   color: var(--cor-texto);
@@ -926,8 +905,8 @@ select.entrada {
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--marca), color-mix(in oklab, var(--marca) 72%, black));
-  color: var(--cor-sobre-cor);
+  background: var(--aceso-fundo);
+  color: var(--aceso-texto);
   font-size: 12px;
   font-weight: var(--peso-titulo);
   letter-spacing: 0.02em;
@@ -1052,6 +1031,104 @@ a.lista-linha:hover {
   text-align: center;
 }
 
+/* ── entrar: o painel da marca à esquerda, o formulário à direita ────── */
+.entrar {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-wrap: wrap;
+  background: var(--cor-fundo);
+}
+.entrar-painel {
+  position: relative;
+  flex: 1 1 420px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 56px;
+  overflow: hidden;
+  background: var(--marca);
+  color: #ffffff;
+}
+/* os dois círculos, como o da logo */
+.entrar-painel::before,
+.entrar-painel::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.entrar-painel::before {
+  right: -180px;
+  bottom: -180px;
+  width: 560px;
+  height: 560px;
+  border: 2px solid rgb(255 255 255 / 0.22);
+}
+.entrar-painel::after {
+  right: -90px;
+  bottom: -90px;
+  width: 380px;
+  height: 380px;
+  border: 2px solid rgb(255 255 255 / 0.14);
+}
+.entrar-painel > * {
+  position: relative;
+}
+.entrar-logo {
+  width: 120px;
+  height: 120px;
+}
+.entrar-lema {
+  display: grid;
+  gap: 12px;
+  max-width: 440px;
+}
+.entrar-lema h2 {
+  font-family: var(--fonte-titulo);
+  font-size: 38px;
+  font-weight: var(--peso-titulo);
+  line-height: 1.15;
+}
+.entrar-lema p {
+  font-size: 16px;
+  line-height: 1.55;
+  color: #fbe6f3;
+}
+.entrar-principal {
+  flex: 1 1 420px;
+  display: grid;
+  place-items: center;
+  padding: 56px 32px;
+}
+@media (max-width: 767px) {
+  .entrar-painel {
+    flex-basis: 100%;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    padding: 28px 24px;
+  }
+  .entrar-logo {
+    width: 72px;
+    height: 72px;
+  }
+  .entrar-lema h2 {
+    font-size: 22px;
+  }
+  .entrar-lema p {
+    display: none;
+  }
+  .entrar-principal {
+    padding: 32px 16px;
+  }
+}
+
+.entrar .centro-pe {
+  text-align: left;
+}
+
 /* ── o chat ──────────────────────────────────────────────────────────── */
 .chat {
   display: flex;
@@ -1138,6 +1215,7 @@ a.lista-linha:hover {
   border-bottom: 1px solid var(--cor-borda);
 }
 .chat-titulo {
+  font-family: var(--fonte-titulo);
   overflow: hidden;
   font-size: 16px;
   font-weight: var(--peso-forte);

@@ -3,7 +3,7 @@ import { getCurrentUser } from "@/server/lib/current-user";
 import { ChangePasswordForm } from "@/views/components/ChangePasswordForm";
 import { initials } from "@/views/lib/initials";
 
-export const metadata = { title: "A minha conta | ElevateOne" };
+export const metadata = { title: "A minha conta | IGF" };
 
 export default async function AccountPage() {
   const user = await getCurrentUser();

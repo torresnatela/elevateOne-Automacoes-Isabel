@@ -6,7 +6,7 @@ import { fromLocalDateTime, OFFICE_TIME_ZONE, toLocalDateTime } from "@/server/l
 import type { OfficeState } from "@/server/services/office.service";
 import { Icon, type IconName } from "@/views/components/Icon";
 
-export const metadata = { title: "Início | ElevateOne" };
+export const metadata = { title: "Início | IGF" };
 
 const STATE_CLASS: Record<OfficeState, string> = {
   trabalho: "estado trabalho",

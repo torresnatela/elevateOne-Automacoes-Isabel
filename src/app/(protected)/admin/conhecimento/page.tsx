@@ -5,7 +5,7 @@ import { hasRole } from "@/server/policies/authorization";
 import { AgentPromptEditor } from "@/views/components/AgentPromptEditor";
 import { KnowledgeManager } from "@/views/components/KnowledgeManager";
 
-export const metadata = { title: "Base de conhecimento | ElevateOne" };
+export const metadata = { title: "Base de conhecimento | IGF" };
 
 export default async function KnowledgePage() {
   const user = await getCurrentUser();

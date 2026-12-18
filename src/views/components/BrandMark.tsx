@@ -1,14 +1,14 @@
 import Image from "next/image";
 
-const SIZES = { pequeno: 16, normal: 22, grande: 34 } as const;
+const SIZES = { pequeno: 30, normal: 44, grande: 120 } as const;
 
-/** O símbolo da ElevateOne num ladrilho neutro, com o brilho da marca à volta. */
+/** A logo da IGF: a cores no tema claro, branca no escuro (o CSS mostra a certa). */
 export function BrandMark({ size = "normal" }: { size?: keyof typeof SIZES }) {
-  const height = SIZES[size];
+  const px = SIZES[size];
   return (
     <span className={size === "normal" ? "simbolo" : `simbolo ${size}`} aria-hidden="true">
-      {/* (o logótipo tem 215 × 329) */}
-      <Image src="/logo-mark.png" alt="" width={Math.round((height * 215) / 329)} height={height} />
+      <Image className="logo-clara" src="/logo-igf.png" alt="" width={px} height={px} />
+      <Image className="logo-escura" src="/logo-igf-branco.png" alt="" width={px} height={px} />
     </span>
   );
 }

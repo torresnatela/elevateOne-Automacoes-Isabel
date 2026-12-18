@@ -52,10 +52,10 @@ export function AppNav({ user }: { user: { name: string; role: "ADMIN" | "USER" 
 
   return (
     <nav className="nav" aria-label="Principal">
-      <Link className="marca" href="/dashboard" aria-label="ElevateOne Automações, início">
+      <Link className="marca" href="/dashboard" aria-label="Automações IGF, início">
         <BrandMark />
         <span className="marca-textos">
-          <span className="marca-nome">ElevateOne</span>
+          <span className="marca-nome">IGF</span>
           <span className="marca-modulo">Automações</span>
         </span>
       </Link>

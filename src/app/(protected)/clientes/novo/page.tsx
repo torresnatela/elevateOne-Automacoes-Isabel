@@ -4,7 +4,7 @@ import { userAdminService } from "@/server/container";
 import { getCurrentUser } from "@/server/lib/current-user";
 import { ClientForm } from "@/views/components/ClientForm";
 
-export const metadata = { title: "Novo cliente | ElevateOne" };
+export const metadata = { title: "Novo cliente | IGF" };
 
 export default async function NewClientPage() {
   const user = await getCurrentUser();

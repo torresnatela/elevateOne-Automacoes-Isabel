@@ -4,7 +4,7 @@ import { getCurrentUser } from "@/server/lib/current-user";
 import { hasRole } from "@/server/policies/authorization";
 import { Icon, type IconName } from "@/views/components/Icon";
 
-export const metadata = { title: "Administração | ElevateOne" };
+export const metadata = { title: "Administração | IGF" };
 
 const AREAS: { href: string; icon: IconName; title: string; text: string }[] = [
   {
